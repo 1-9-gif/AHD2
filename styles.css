@@ -1,0 +1,179 @@
+/* RESET GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* FUENTE Y BASE */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #0f172a;
+    color: #e2e8f0;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+/* ENCABEZADO */
+header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+header button {
+    background: #22c55e;
+    border: none;
+    padding: 10px 20px;
+    color: #fff;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+header button:hover {
+    background: #16a34a;
+}
+
+/* NAVEGACIÓN */
+nav {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #38bdf8;
+    font-weight: bold;
+    display: inline-block;
+    margin: 5px 0;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #0ea5e9;
+}
+
+/* TITULOS */
+h1 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+/* SECCIONES */
+section {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* IMÁGENES */
+figure {
+    text-align: center;
+    margin: 20px 0;
+}
+
+img {
+    max-width: 100%;
+    border-radius: 12px;
+    box-shadow: 0px 4px 20px rgba(0,0,0,0.4);
+}
+
+figcaption {
+    margin-top: 8px;
+    font-size: 0.9rem;
+    color: #94a3b8;
+}
+
+/* TEXTO */
+p {
+    margin: 10px 0;
+    text-align: justify;
+}
+
+/* LISTAS */
+ul, ol {
+    margin: 15px 0;
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 5px;
+}
+
+/* FORMULARIO */
+form {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input {
+    padding: 10px;
+    border-radius: 6px;
+    border: none;
+    outline: none;
+}
+
+button[type="submit"] {
+    background: #3b82f6;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button[type="submit"]:hover {
+    background: #2563eb;
+}
+
+/* TABLA */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    border: 1px solid #334155;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background-color: #1e293b;
+}
+
+/* IFRAME (VIDEO) */
+iframe {
+    width: 100%;
+    height: 300px;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+/* FOOTER */
+footer {
+    margin-top: 30px;
+    text-align: center;
+    color: #64748b;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    body {
+        padding: 10px;
+    }
+
+    h1 {
+        font-size: 1.5rem;
+    }
+
+    iframe {
+        height: 200px;
+    }
+}
+
+
